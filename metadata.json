@@ -1,0 +1,6 @@
+{
+  "name": "EDA - AI Nutrition & Calorie Tracker",
+  "description": "Aqlli taom tahlili va shaxsiy vazn rejimi platformasi (EDA)",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
